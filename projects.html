@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - Shashwat Yadav</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-name">Shashwat Yadav</a>
+      <button type="button" id="menu-button">Menu</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html" class="current">Projects</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>My Projects</h1>
+      <p class="page-label">A collection of projects I've worked on while exploring software development, artificial intelligence and real-world problem solving.</p>
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-showcase">
+        <div class="project-meta">
+          <span class="project-category">Computer Vision &amp; Web App</span>
+          <span class="status-badge status-local">Runs Locally</span>
+        </div>
+        <h2>CrowdLens – Crowd Density Analyzer</h2>
+        <p>CrowdLens is a local web-based crowd analytics application that detects people and analyzes crowd density in images and videos.</p>
+        <h3>Key Features</h3>
+        <ul>
+          <li>Person detection using YOLOv8 with OpenCV HOG fallback detection.</li>
+          <li>Image-based and video-based crowd analysis.</li>
+          <li>Crowd density visualization with heatmap and grid-based analysis.</li>
+          <li>People counting, hotspot identification, and crowd count timeline for video analysis.</li>
+        </ul>
+        <h3>Technology Stack</h3>
+        <div class="project-tech">
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">Flask</span>
+          <span class="tech-tag">YOLOv8</span>
+          <span class="tech-tag">OpenCV</span>
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+        <div class="project-actions">
+          <a class="button" href="https://github.com/shashwatyadav-007/Crowdlens" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <button type="button" class="button button-disabled" disabled>Live Demo</button>
+        </div>
+      </article>
+
+      <article class="project-showcase">
+        <div class="project-meta">
+          <span class="project-category">Full-Stack &amp; AI Analytics</span>
+          <span class="status-badge status-dev">In Development</span>
+        </div>
+        <h2>PharmaKon – Pharmacy Management and Analytics System</h2>
+        <p>PharmaKon is an intelligent pharmacy management platform designed to manage pharmacy operations while providing inventory analytics, predictive insights and AI-assisted decision support.</p>
+        <h3>Key Features &amp; Planned Capabilities</h3>
+        <ul>
+          <li>Pharmacy inventory management, point-of-sale billing, and FEFO-based batch tracking (First Expiry, First Out).</li>
+          <li>Stock movement tracking, expiry alerts, and reorder alerts.</li>
+          <li>Sales and profit analytics with inventory replenishment insights.</li>
+          <li>Machine-learning-based demand forecasting and AI-assisted decision support (some advanced analytics features are under active development).</li>
+        </ul>
+        <h3>Technology Stack</h3>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">Python</span>
+          <span class="tech-tag">FastAPI</span>
+          <span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">SQLAlchemy</span>
+          <span class="tech-tag">Pandas</span>
+          <span class="tech-tag">NumPy</span>
+          <span class="tech-tag">Plotly</span>
+          <span class="tech-tag">Scikit-learn / XGBoost</span>
+          <span class="tech-tag">LLM tool calling</span>
+        </div>
+        <div class="project-actions">
+          <a class="button" href="https://github.com/shashwatyadav-007/pharmakon" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <button type="button" class="button button-disabled" disabled>Live Demo</button>
+        </div>
+      </article>
+
+      <article class="project-showcase">
+        <div class="project-meta">
+          <span class="project-category">Web Application</span>
+          <span class="status-badge status-planning">Planning Stage</span>
+        </div>
+        <h2>ParkUp – Smart Parking Reservation Platform</h2>
+        <p>ParkUp is a planned web-based parking reservation platform designed to help drivers find available parking spaces and reserve them for specific time windows. The public repository is currently in the planning stage, with documentation and development setup established while application code is not yet implemented.</p>
+        <h3>Planned Features</h3>
+        <ul>
+          <li>Parking slot availability and parking space discovery.</li>
+          <li>Time-based parking reservations with conflict prevention.</li>
+          <li>Real-time availability updates.</li>
+          <li>User authentication and parking reservation management.</li>
+        </ul>
+        <h3>Planned Technology Stack</h3>
+        <div class="project-tech">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Vite</span>
+          <span class="tech-tag">Tailwind CSS</span>
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">MongoDB</span>
+          <span class="tech-tag">Mongoose</span>
+          <span class="tech-tag">Socket.IO</span>
+          <span class="tech-tag">JWT</span>
+        </div>
+        <div class="project-actions">
+          <a class="button" href="https://github.com/shashwatyadav-007/ParkUp" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+          <button type="button" class="button button-disabled" disabled>Live Demo</button>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="page-links">
+      <a href="resume2.html">&laquo; View Resume (Page 2)</a>
+      <a href="biodata.html">Go to Bio-data &raquo;</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>Shashwat Yadav | 1CR24CS168</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

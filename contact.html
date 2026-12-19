@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Shashwat Yadav</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-name">Shashwat Yadav</a>
+      <button type="button" id="menu-button">Menu</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="biodata.html">Biodata</a></li>
+          <li><a href="contact.html" class="current">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-header">
+      <h1>Contact</h1>
+      <p class="page-label">Get in touch via email, profiles, or the demo form below</p>
+    </div>
+
+    <section>
+      <h2>My Details</h2>
+      <ul>
+        <li>Personal Email: <a href="mailto:yadavshashwat2006@gmail.com">yadavshashwat2006@gmail.com</a></li>
+        <li>College Email: <a href="mailto:shashwat.cse24@cmrit.ac.in">shashwat.cse24@cmrit.ac.in</a></li>
+        <li>Mobile: +91 8861232251</li>
+        <li>GitHub: <a href="https://github.com/shashwatyadav-007" target="_blank" rel="noopener noreferrer">github.com/shashwatyadav-007</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/shashwatyadav007/" target="_blank" rel="noopener noreferrer">linkedin.com/in/shashwatyadav007</a></li>
+        <li>LeetCode: <a href="https://leetcode.com/u/shashwatyadav-007/" target="_blank" rel="noopener noreferrer">leetcode.com/u/shashwatyadav-007</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Send a Message</h2>
+      <p class="contact-note">Note: This form is a frontend demonstration with JavaScript validation only and does not send actual emails.</p>
+      <form id="contact-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name">
+        <p class="error" id="name-error"></p>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+        <p class="error" id="email-error"></p>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5"></textarea>
+        <p class="error" id="message-error"></p>
+
+        <button type="submit">Send Message</button>
+        <div id="form-message"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Shashwat Yadav | 1CR24CS168</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
