@@ -36,31 +36,23 @@ header {
   flex-wrap: wrap;
 }
 
+/* ===== Logo ===== */
+
 .site-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: #1f2937;
-  text-decoration: none;
-  font-size: 19px;
+  font-family: "Courier New", monospace;
+  font-size: 22px;
   font-weight: bold;
-  letter-spacing: -0.2px;
-  transition: color 0.2s ease;
-}
-
-.site-brand:hover {
-  color: #b58914;
+  color: #1f2f4d;
   text-decoration: none;
 }
 
-.brand-mark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  color: #1f2937;
-  flex-shrink: 0;
+/* the "/>" part is gold */
+.brand-accent {
+  color: #d4a017;
+}
+
+.site-brand:hover .brand-accent {
+  color: #1f2f4d;
 }
 
 nav {
