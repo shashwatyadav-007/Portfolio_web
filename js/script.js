@@ -6,7 +6,7 @@ if (yearSpan) {
   yearSpan.textContent = new Date().getFullYear();
 }
 
-// Contact form validation (only runs on contact.html)
+// Contact form validation and sending with Web3Forms (only runs on contact.html)
 var contactForm = document.getElementById("contact-form");
 
 if (contactForm) {
@@ -18,6 +18,7 @@ if (contactForm) {
     var email = document.getElementById("email").value.trim();
     var message = document.getElementById("message").value.trim();
     var formMessage = document.getElementById("form-message");
+    var submitButton = document.getElementById("submit-button");
     var isValid = true;
 
     // clear old messages
@@ -47,12 +48,42 @@ if (contactForm) {
       isValid = false;
     }
 
-    if (isValid) {
-      // This form does not send anything to a server.
-      formMessage.textContent = "Thank you, " + name + "! Your message has been checked. (This demo form does not send email.)";
-      formMessage.className = "success";
-      contactForm.reset();
+    if (!isValid) {
+      return;
     }
+
+    // Stop double clicks while the message is being sent
+    submitButton.disabled = true;
+    submitButton.textContent = "Sending...";
+
+    // FormData collects every field in the form, including the hidden access key
+    var formData = new FormData(contactForm);
+
+    fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: formData
+    })
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (data) {
+        if (data.success) {
+          formMessage.textContent = "Thank you, " + name + "! Your message has been sent.";
+          formMessage.className = "success";
+          contactForm.reset();
+        } else {
+          formMessage.textContent = "Could not send your message: " + data.message;
+          formMessage.className = "error-box";
+        }
+      })
+      .catch(function () {
+        formMessage.textContent = "Network error. Please check your connection and try again.";
+        formMessage.className = "error-box";
+      })
+      .finally(function () {
+        submitButton.disabled = false;
+        submitButton.textContent = "Send Message";
+      });
   });
 }
 
@@ -87,7 +118,7 @@ $(document).ready(function () {
 
   // Make sure the menu is visible again if the window is made wider
   $(window).resize(function () {
-    if ($(window).width() > 700) {
+    if ($(window).width() > 820) {
       $("nav").show();
     }
   });

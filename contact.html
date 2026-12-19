@@ -10,16 +10,28 @@
 
   <header>
     <div class="header-inner">
-      <a href="index.html" class="site-name">Shashwat Yadav</a>
+      <a href="index.html" class="site-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+            <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+            <polyline points="3 7 12 12 21 7"></polyline>
+            <line x1="12" y1="12" x2="12" y2="22"></line>
+          </svg>
+        </span>
+        <span>Shashwat Yadav</span>
+      </a>
       <button type="button" id="menu-button">Menu</button>
       <nav>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
           <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
           <li><a href="biodata.html">Biodata</a></li>
           <li><a href="contact.html" class="current">Contact</a></li>
         </ul>
+        <a class="nav-cta" href="assets/1CR24CS168_Shashwat Yadav.pdf" download>Download Resume</a>
       </nav>
     </div>
   </header>
@@ -44,28 +56,31 @@
 
     <section>
       <h2>Send a Message</h2>
-      <p class="contact-note">Note: This form is a frontend demonstration with JavaScript validation only and does not send actual emails.</p>
       <form id="contact-form" novalidate>
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name">
-        <p class="error" id="name-error"></p>
+  <input type="hidden" name="access_key" value="2be04691-60f8-48c5-9db4-bfec2f143466">
+  <input type="hidden" name="subject" value="New Message from Portfolio Website">
 
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email">
-        <p class="error" id="email-error"></p>
+  <label for="name">Name</label>
+  <input type="text" id="name" name="name">
+  <p class="error" id="name-error"></p>
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5"></textarea>
-        <p class="error" id="message-error"></p>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email">
+  <p class="error" id="email-error"></p>
 
-        <button type="submit">Send Message</button>
-        <div id="form-message"></div>
-      </form>
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5"></textarea>
+  <p class="error" id="message-error"></p>
+
+  <button type="submit" id="submit-button">Send Message</button>
+  <div id="form-message"></div>
+</form>
     </section>
   </main>
 
   <footer>
-    <p>Shashwat Yadav | 1CR24CS168</p>
+    <p>Shashwat Yadav</p>
+    <p>Computer Science Engineering | CMR Institute of Technology</p>
   </footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

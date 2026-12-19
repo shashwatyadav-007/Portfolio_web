@@ -3,47 +3,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home - Shashwat Yadav</title>
+  <title>Shashwat Yadav | Portfolio &amp; Resume</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
   <header>
     <div class="header-inner">
-      <a href="index.html" class="site-name">Shashwat Yadav</a>
+      <a href="index.html" class="site-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+            <polygon points="12 2 21 7 21 17 12 22 3 17 3 7 12 2"></polygon>
+            <polyline points="3 7 12 12 21 7"></polyline>
+            <line x1="12" y1="12" x2="12" y2="22"></line>
+          </svg>
+        </span>
+        <span>Shashwat Yadav</span>
+      </a>
       <button type="button" id="menu-button">Menu</button>
       <nav>
         <ul>
           <li><a href="index.html" class="current">Home</a></li>
-          <li><a href="resume.html">Resume</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="projects.html">Projects</a></li>
+          <li><a href="resume.html">Resume</a></li>
           <li><a href="biodata.html">Biodata</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <a class="nav-cta" href="assets/1CR24CS168_Shashwat Yadav.pdf" download>Download Resume</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="intro">
-      <div class="photo-frame">
-        <img src="assets/profile.jpg" alt="Portrait of Shashwat Yadav">
-      </div>
-      <div>
-        <p class="intro-label">Computer Science Engineering Student</p>
-        <h1>Shashwat Yadav</h1>
-        <p>I am pursuing a Bachelor of Engineering in Computer Science Engineering at CMR Institute of Engineering, Bengaluru (Batch of 2028).</p>
-        <p>I focus on Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and building practical full-stack web applications.</p>
-        <div class="intro-links">
-          <a class="button download-btn" href="assets/1CR24CS168_Shashwat Yadav.pdf" download>Download Resume</a>
-          <a class="text-link" href="https://github.com/shashwatyadav-007" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a class="text-link" href="https://www.linkedin.com/in/shashwatyadav007/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-          <a class="text-link" href="https://leetcode.com/u/shashwatyadav-007/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+    <!-- Hero Section -->
+    <div class="hero-section">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for Internships</span>
         </div>
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Shashwat Yadav<span class="hero-name-dot">.</span></h1>
+        <p class="hero-subtitle">Computer Science Engineering Student</p>
+        <p class="hero-text">I build intelligent systems and full-stack web applications with a focus on AI/ML, data analytics, computer vision, and solving real-world problems.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="projects.html">View Projects &rarr;</a>
+          <a class="button button-outline" href="assets/1CR24CS168_Shashwat Yadav.pdf" download>Download Resume</a>
+        </div>
+        <div class="hero-socials">
+          <a class="social-link" href="https://github.com/shashwatyadav-007" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a class="social-link" href="https://www.linkedin.com/in/shashwatyadav007/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="social-link" href="https://leetcode.com/u/shashwatyadav-007/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <img class="hero-photo" src="assets/profile.jpg" alt="Portrait of Shashwat Yadav">
+      </div>
+    </div>
+
+    <!-- Quick Information Strip -->
+    <div class="info-strip">
+      <div class="info-item">
+        <span class="info-icon" aria-hidden="true">&#9635;</span>
+        <div>
+          <div class="info-value">3+</div>
+          <div class="info-label">Projects</div>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon" aria-hidden="true">&#9733;</span>
+        <div>
+          <div class="info-value">8.3 / 10</div>
+          <div class="info-label">CGPA</div>
+        </div>
+      </div>
+      <div class="info-item">
+        <span class="info-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+            <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"></path>
+          </svg>
+        </span>
+        <div>
+          <div class="info-value">2028</div>
+          <div class="info-label">Graduation</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am pursuing a Bachelor of Engineering in Computer Science Engineering at CMR Institute of Engineering, Bengaluru (Batch of 2028), with a current CGPA of 8.3/10.</p>
+      <p>My academic and project work focuses on Artificial Intelligence, Machine Learning, Computer Vision, Data Analytics, and full-stack web development. I enjoy learning through hands-on projects, hackathons, and continuous practice in problem-solving and algorithm design.</p>
+      <div class="section-footer-link">
+        <a class="button" href="resume.html">Read Full Resume &rarr;</a>
       </div>
     </section>
 
-    <section>
+    <!-- Education Timeline -->
+    <section id="education">
       <h2>Educational Background</h2>
       <div class="timeline">
         <div class="timeline-item">
@@ -73,53 +136,76 @@
       </div>
     </section>
 
-    <section>
-      <h2>Technical Interests</h2>
-      <div class="tag-list">
-        <span class="tag">Artificial Intelligence</span>
-        <span class="tag">Machine Learning</span>
-        <span class="tag">Deep Learning</span>
-        <span class="tag">Generative AI</span>
-        <span class="tag">Computer Vision</span>
-        <span class="tag">Data Analytics</span>
-        <span class="tag">Backend Development</span>
-        <span class="tag">Frontend Development</span>
-      </div>
-    </section>
-
-    <section>
-      <h2>Explore This Website</h2>
-      <div class="card-grid">
-        <a class="nav-card" href="resume.html">
-          <span class="nav-card-label">01 &bull; Academic</span>
-          <h3>View Resume</h3>
-          <p>View my career objective, education, technical skills, projects, and certifications across two pages.</p>
-          <span class="nav-card-link">Open Resume &rarr;</span>
-        </a>
-        <a class="nav-card" href="projects.html">
-          <span class="nav-card-label">02 &bull; Portfolio</span>
-          <h3>View Projects</h3>
-          <p>Explore CrowdLens, PharmaKon, and ParkUp with key features, tech stacks, and GitHub links.</p>
-          <span class="nav-card-link">Open Projects &rarr;</span>
-        </a>
-        <a class="nav-card" href="biodata.html">
-          <span class="nav-card-label">03 &bull; Personal</span>
-          <h3>View Biodata</h3>
-          <p>See my personal details, contact information, languages known, hobbies, and declaration.</p>
-          <span class="nav-card-link">Open Bio-data &rarr;</span>
-        </a>
-        <a class="nav-card" href="contact.html">
-          <span class="nav-card-label">04 &bull; Connect</span>
-          <h3>Contact Me</h3>
-          <p>Find my email addresses, GitHub and LinkedIn profiles, or try the validated demo contact form.</p>
-          <span class="nav-card-link">Contact Me &rarr;</span>
-        </a>
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Programming Languages</h3>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Java</span>
+            <span class="tag">C</span>
+            <span class="tag">SQL</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>AI &amp; Machine Learning</h3>
+          <div class="tag-list">
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Supervised &amp; Unsupervised Learning</span>
+            <span class="tag">LLMs</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">Agentic AI</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Computer Vision</h3>
+          <div class="tag-list">
+            <span class="tag">YOLOv8</span>
+            <span class="tag">OpenCV</span>
+            <span class="tag">Object Detection</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Backend Development</h3>
+          <div class="tag-list">
+            <span class="tag">Flask</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend Development</h3>
+          <div class="tag-list">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Databases &amp; Analytics</h3>
+          <div class="tag-list">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+            <span class="tag">Seaborn</span>
+            <span class="tag">Data Preprocessing</span>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>Shashwat Yadav | 1CR24CS168</p>
+    <p>Shashwat Yadav</p>
+    <p>Computer Science Engineering | CMR Institute of Technology</p>
   </footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
